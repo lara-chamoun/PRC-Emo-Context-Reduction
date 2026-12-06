@@ -1,0 +1,4 @@
+Split,Samples,Min tokens,Mean tokens,Median tokens,95th percentile,Max tokens,Above 2048,Above limit (%),Total tokens
+train,5163,518,756.01,742,939.0,1338,0,0.0,3903295
+valid,647,525,748.64,735,919.7,1073,0,0.0,484367
+test,1623,532,774.17,759,967.8,1363,0,0.0,1256483

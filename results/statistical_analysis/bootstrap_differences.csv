@@ -1,0 +1,6 @@
+Comparison,Configuration_A,Configuration_B,F1_Difference_pp,CI_Lower,CI_Upper,CI_Excludes_Zero,Interpretation
+Combined context reduction,train2_test2,train5_test5,-0.5726612524933472,-2.3420926879250605,1.2288886029542971,False,CI includes zero
+Inference context reduction,train5_test2,train5_test5,-1.1792012288603786,-2.5682062702483264,0.21768015325398393,False,CI includes zero
+Training context reduction,train2_test5,train5_test5,-0.45432420043489685,-2.3328686086353376,1.4397466404844934,False,CI includes zero
+Training effect at inference w=2,train2_test2,train5_test2,0.6065399763670314,-1.1986750249649336,2.4136542802799794,False,CI includes zero
+Inference effect at training w=2,train2_test2,train2_test5,-0.11833705205845035,-1.5040466729925759,1.2555940805456212,False,CI includes zero

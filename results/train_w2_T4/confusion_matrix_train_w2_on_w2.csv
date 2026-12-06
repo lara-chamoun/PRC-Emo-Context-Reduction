@@ -1,0 +1,7 @@
+,happy,sad,neutral,angry,excited,frustrated
+happy,50,1,22,0,71,0
+sad,0,195,23,1,0,26
+neutral,6,15,299,6,11,47
+angry,0,2,12,111,0,45
+excited,22,1,54,1,221,0
+frustrated,1,11,57,49,1,262

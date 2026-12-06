@@ -1,0 +1,31 @@
+{
+  "config": {
+    "train_window": 2,
+    "test_window": 5,
+    "seed": 42,
+    "gpu": "NVIDIA L4",
+    "batch_size": 4,
+    "max_new_tokens": 8,
+    "adapter_hash": "75586b3270082e16caf4ab15dd36632de4e1dcb67345dc431e9ee7ad5f09b2ac",
+    "prompt_hash": "6dfe3191bf73e66a3d6f54ca78a41546d57643518b1c8d32b5224b35d2fc9ce6"
+  },
+  "train_window": 2,
+  "test_window": 5,
+  "gpu": "NVIDIA L4",
+  "samples": 1623,
+  "weighted_f1": 70.19436833518932,
+  "macro_f1": 69.00566584932692,
+  "accuracy": 70.24029574861368,
+  "invalid_outputs": 0,
+  "avg_prompt_tokens": 770.4146642020949,
+  "max_prompt_tokens": 1359,
+  "total_prompt_tokens": 1250383,
+  "total_padded_tokens": 1251724,
+  "padding_overhead": 1341,
+  "total_eval_seconds": 638.6432914800021,
+  "total_eval_minutes": 10.644054858000034,
+  "seconds_per_sample_batched": 0.3934955585212582,
+  "samples_per_second": 2.54132474520923,
+  "latency_bs1_ms": 543.3303002400044,
+  "peak_gpu_gb": 6.7023138999938965
+}

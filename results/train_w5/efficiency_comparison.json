@@ -1,0 +1,12 @@
+{
+  "training_window": 5,
+  "baseline_test_window": 5,
+  "reduced_test_window": 2,
+  "input_token_reduction_pct": 15.3,
+  "weighted_f1_change_pp": -1.18,
+  "macro_f1_change_pp": -1.29,
+  "accuracy_change_pp": -1.11,
+  "inference_time_reduction_pct": 15.06,
+  "latency_reduction_pct": 8.04,
+  "peak_memory_reduction_pct": 2.29
+}

@@ -1,0 +1,4 @@
+Split,Samples,Min difficulty,Max difficulty,Mean difficulty,Std difficulty,Unique difficulty scores
+train,5163,0.0364,1.0441,0.4044715475498742,0.1626527933764732,107
+valid,647,0.0,0.0,0.0,0.0,1
+test,1623,0.0,0.0,0.0,0.0,1
