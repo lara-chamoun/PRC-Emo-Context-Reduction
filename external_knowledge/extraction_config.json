@@ -1,0 +1,15 @@
+{
+  "dataset": "iemocap",
+  "model": "Qwen3-14B",
+  "quantization": "4-bit NF4",
+  "precision": "FP16",
+  "thinking": false,
+  "window": 5,
+  "emotion_batch_size": 8,
+  "speaker_batch_size": 4,
+  "temperature": 0.3,
+  "emotion_top_p": 0.9,
+  "speaker_top_p": 0.85,
+  "max_new_tokens": 800,
+  "seed": 42
+}

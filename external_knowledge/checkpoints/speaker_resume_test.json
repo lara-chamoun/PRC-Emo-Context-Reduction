@@ -1,0 +1,50 @@
+{
+  "[\"valid\", \"Ses04F_script02_1\", \"LINDA\"]": {
+    "split": "valid",
+    "conv_id": "Ses04F_script02_1",
+    "speaker_name": "LINDA",
+    "Response": "Linda appears indifferent and disengaged from Michael’s enthusiasm, showing minimal interest in the event they came to witness. She seems more focused on practicality and comfort rather than experiencing the magical or mysterious aspects Michael emphasizes. Her responses are short and dismissive, indicating she does not share his sense of wonder or connection to nature. Linda also questions the value of the experience, suggesting she finds it trivial compared to Michael’s poetic interpretation."
+  },
+  "[\"valid\", \"Ses04F_script02_1\", \"MICHAEL\"]": {
+    "split": "valid",
+    "conv_id": "Ses04F_script02_1",
+    "speaker_name": "MICHAEL",
+    "Response": "Michael displays enthusiastic, almost poetic fascination with nature's phenomena, viewing them as profound and magical events. He speaks passionately, using vivid imagery and metaphors to elevate mundane occurrences into meaningful experiences. His tone suggests optimism, nostalgia, and a deep appreciation for moments he perceives as unique or rare. Despite Linda’s indifference, Michael remains fervently engaged, reflecting a personality driven by curiosity and emotional investment in shared experiences."
+  },
+  "[\"valid\", \"Ses02F_impro07\", \"JOHN\"]": {
+    "split": "valid",
+    "conv_id": "Ses02F_impro07",
+    "speaker_name": "JOHN",
+    "Response": "John appears supportive and enthusiastic about Patricia's acceptance to USC. He shows genuine happiness for her achievement and engages in positive, encouraging dialogue throughout the conversation. His responses reflect warmth, camaraderie, and an appreciation for Patricia’s accomplishment. John also participates in playful banter regarding USC's reputation and traditions, indicating he values Patricia’s success and shares in her excitement."
+  },
+  "[\"valid\", \"Ses02F_impro07\", \"PATRICIA\"]": {
+    "split": "valid",
+    "conv_id": "Ses02F_impro07",
+    "speaker_name": "PATRICIA",
+    "Response": "Patricia displays enthusiasm, optimism, and a strong sense of accomplishment regarding her acceptance to USC. She expresses genuine excitement about attending, appreciating its prestige, opportunities, and campus environment. Her tone reflects confidence and relief after making a major life decision. Patricia also shows eagerness to explore academic options and connect with others, highlighting her social nature and forward-thinking mindset."
+  },
+  "[\"valid\", \"Ses02M_script01_2\", \"JOHN\"]": {
+    "split": "valid",
+    "conv_id": "Ses02M_script01_2",
+    "speaker_name": "JOHN",
+    "Response": "John appears calm, patient, and level-headed amidst Patricia’s intense emotions. He tries to de-escalate conflicts by suggesting rational perspectives or redirecting attention from tension. His dialogue suggests empathy, though he occasionally struggles to fully grasp Patricia’s concerns. John seems loyal and supportive, yet hesitant to engage deeply in Patricia’s fears, possibly due to uncertainty or reluctance to confront uncomfortable truths."
+  },
+  "[\"valid\", \"Ses02M_script01_2\", \"PATRICIA\"]": {
+    "split": "valid",
+    "conv_id": "Ses02M_script01_2",
+    "speaker_name": "PATRICIA",
+    "Response": "Patricia displays intense emotional conviction, unwavering belief in her perspective, and a deep sense of loyalty. Her dialogue reveals a strong will, protective instincts toward others' beliefs, and an almost desperate need for validation. She speaks with urgency, suggesting underlying anxiety or fear tied to someone’s return. Patricia also shows resilience, drawing strength from shared values and steadfastness against doubt."
+  },
+  "[\"valid\", \"Ses03M_impro02\", \"ROBERT\"]": {
+    "split": "valid",
+    "conv_id": "Ses03M_impro02",
+    "speaker_name": "ROBERT",
+    "Response": "Robert displays loyalty and commitment to his career, showing reluctance to abandon a long-term profession despite personal sacrifices. He prioritizes professional advancement and feels obligated due to past experiences and promotions. However, he also shows vulnerability and emotional conflict when faced with Jennifer’s concerns, indicating internal struggle and love for his family."
+  },
+  "[\"valid\", \"Ses03M_impro02\", \"JENNIFER\"]": {
+    "split": "valid",
+    "conv_id": "Ses03M_impro02",
+    "speaker_name": "JENNIFER",
+    "Response": "Jennifer displays deep emotional vulnerability, prioritizing familial bonds over external opportunities. She expresses exhaustion, fear of separation, and a longing for stability. Her tone shifts from hesitant concern to firm resolve when confronting Robert’s deployment decision. She emphasizes the importance of presence in raising their daughter, showing selflessness and a desire for connection. Jennifer also reveals frustration with recurring separations, indicating underlying resentment toward Robert’s profession."
+  }
+}
